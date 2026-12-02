@@ -79,11 +79,14 @@
   .flash.ok { border-color: var(--ok); color: var(--ok); }
   .alt { margin: 16px 0 0; text-align: center; color: var(--muted); font-size: .9rem; }
   .alt a, a.inline { color: var(--accent); }
+  .brand { display: flex; justify-content: flex-end; margin: 0 0 12px; }
+  .brand img { width: 200px; max-width: 45%; height: auto; }
   {% block styles %}{% endblock %}
 </style>
 </head>
 <body>
 <main{% block main_class %}{% endblock %}>
+  <div class="brand"><img src="{{ url_for('static', filename='ccc-parchment.png') }}" alt="" width="1058" height="397"></div>
   {% if g.user %}
   <nav class="user" aria-label="Konto">
     <span>{{ g.user['name'] }}</span>
